@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T10:16:06.318Z",
-  "totalOutlets": 104057,
+  "generatedAt": "2026-11-29T10:12:29.523Z",
+  "totalOutlets": 104056,
   "brands": {
     "hpcl": 24037,
     "iocl": 40031,
-    "bpcl": 28263,
+    "bpcl": 28262,
     "jiobp": 2328,
     "nayara": 9065,
     "shell": 333
@@ -608,8 +608,8 @@
     },
     {
       "prefix": "ttp",
-      "file": "shards/ttp.6d969b7a949c7ca1.json",
-      "count": 1573
+      "file": "shards/ttp.89480628107e1b09.json",
+      "count": 1572
     },
     {
       "prefix": "ttq",
