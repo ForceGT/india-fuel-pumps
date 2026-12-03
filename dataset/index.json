@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T19:08:36.335Z",
-  "totalOutlets": 104102,
+  "generatedAt": "2026-12-03T00:19:35.807Z",
+  "totalOutlets": 104090,
   "brands": {
     "hpcl": 24028,
-    "iocl": 40025,
+    "iocl": 40013,
     "bpcl": 28322,
     "jiobp": 2328,
     "nayara": 9065,
@@ -198,18 +198,18 @@
     },
     {
       "prefix": "teh",
-      "file": "shards/teh.a37eff470cc07b0a.json",
-      "count": 710
+      "file": "shards/teh.a32150916f57d2d0.json",
+      "count": 709
     },
     {
       "prefix": "tej",
-      "file": "shards/tej.717ce29709474c9c.json",
-      "count": 868
+      "file": "shards/tej.e42f303a4c106c29.json",
+      "count": 867
     },
     {
       "prefix": "tek",
-      "file": "shards/tek.763e3c74aafec1fd.json",
-      "count": 1288
+      "file": "shards/tek.df0989e0757dc058.json",
+      "count": 1287
     },
     {
       "prefix": "tem",
@@ -228,13 +228,13 @@
     },
     {
       "prefix": "teq",
-      "file": "shards/teq.b7a97f9f4ea20364.json",
-      "count": 636
+      "file": "shards/teq.ee3945829cbb8c45.json",
+      "count": 635
     },
     {
       "prefix": "ter",
-      "file": "shards/ter.166c5b74dd50a238.json",
-      "count": 770
+      "file": "shards/ter.ed5df073e6c6cd26.json",
+      "count": 768
     },
     {
       "prefix": "tes",
@@ -363,8 +363,8 @@
     },
     {
       "prefix": "tg8",
-      "file": "shards/tg8.44c6b227584cd0c2.json",
-      "count": 450
+      "file": "shards/tg8.49d45cbd14bc2804.json",
+      "count": 449
     },
     {
       "prefix": "tg9",
@@ -688,8 +688,8 @@
     },
     {
       "prefix": "tu5",
-      "file": "shards/tu5.d5955e1ad5fe7bd6.json",
-      "count": 236
+      "file": "shards/tu5.ef00d4a2bf0b21c9.json",
+      "count": 235
     },
     {
       "prefix": "tu6",
@@ -708,8 +708,8 @@
     },
     {
       "prefix": "tu9",
-      "file": "shards/tu9.1119bfa27745baec.json",
-      "count": 1100
+      "file": "shards/tu9.102b0b2325f4b054.json",
+      "count": 1099
     },
     {
       "prefix": "tub",
@@ -718,13 +718,13 @@
     },
     {
       "prefix": "tuc",
-      "file": "shards/tuc.8665c115a29e1f53.json",
-      "count": 1177
+      "file": "shards/tuc.1e57128c3020f121.json",
+      "count": 1175
     },
     {
       "prefix": "tud",
-      "file": "shards/tud.1b2c2b7322c6b3ea.json",
-      "count": 1455
+      "file": "shards/tud.341aa23b701156f7.json",
+      "count": 1454
     },
     {
       "prefix": "tue",
