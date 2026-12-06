@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:05:33.944Z",
-  "totalOutlets": 104467,
+  "generatedAt": "2026-12-06T10:15:36.674Z",
+  "totalOutlets": 104466,
   "brands": {
-    "hpcl": 24375,
-    "iocl": 40027,
+    "hpcl": 24373,
+    "iocl": 40028,
     "bpcl": 28338,
     "jiobp": 2328,
     "nayara": 9065,
@@ -93,17 +93,17 @@
     },
     {
       "prefix": "tdm",
-      "file": "shards/tdm.3c826c6287bf4dc4.json",
-      "count": 674
+      "file": "shards/tdm.5f903028961da37f.json",
+      "count": 675
     },
     {
       "prefix": "tdn",
-      "file": "shards/tdn.fef34b93cf5cfd08.json",
+      "file": "shards/tdn.fbfaf816a9b85de3.json",
       "count": 934
     },
     {
       "prefix": "tdp",
-      "file": "shards/tdp.fb1998ac4547860e.json",
+      "file": "shards/tdp.6f2ab801b009d4b1.json",
       "count": 1524
     },
     {
@@ -113,8 +113,8 @@
     },
     {
       "prefix": "tdr",
-      "file": "shards/tdr.e900766062710860.json",
-      "count": 1843
+      "file": "shards/tdr.2c4058243f5edcbc.json",
+      "count": 1841
     },
     {
       "prefix": "tds",
@@ -708,7 +708,7 @@
     },
     {
       "prefix": "tu9",
-      "file": "shards/tu9.da72114c10cd80c0.json",
+      "file": "shards/tu9.0ed292a839e2530e.json",
       "count": 1104
     },
     {
