@@ -1,12 +1,12 @@
 {
   "previous": {
-    "generatedAt": "2026-12-08T15:40:36.639Z",
-    "totalOutlets": 104465,
+    "generatedAt": "2026-12-09T16:37:42.486Z",
+    "totalOutlets": 104179,
     "brands": {
-      "hpcl": 24371,
-      "iocl": 40032,
+      "hpcl": 24370,
+      "iocl": 40017,
       "bpcl": 28335,
-      "jiobp": 2328,
+      "jiobp": 2058,
       "nayara": 9065,
       "shell": 334
     },
@@ -14,11 +14,11 @@
     "missingBrands": []
   },
   "current": {
-    "generatedAt": "2026-12-09T16:37:42.486Z",
-    "totalOutlets": 104179,
+    "generatedAt": "2026-12-10T17:10:43.598Z",
+    "totalOutlets": 104128,
     "brands": {
-      "hpcl": 24370,
-      "iocl": 40017,
+      "hpcl": 24366,
+      "iocl": 39970,
       "bpcl": 28335,
       "jiobp": 2058,
       "nayara": 9065,
