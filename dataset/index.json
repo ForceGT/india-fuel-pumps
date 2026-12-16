@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T01:59:51.307Z",
+  "generatedAt": "2026-12-16T13:27:23.783Z",
   "totalOutlets": 104907,
   "brands": {
     "hpcl": 25005,
@@ -763,7 +763,7 @@
     },
     {
       "prefix": "tun",
-      "file": "shards/tun.b0b865775162273c.json",
+      "file": "shards/tun.eba7a2cb5c289235.json",
       "count": 1332
     },
     {
@@ -978,7 +978,7 @@
     },
     {
       "prefix": "whu",
-      "file": "shards/whu.6627415d09d4730d.json",
+      "file": "shards/whu.98d530072344c8a0.json",
       "count": 75
     },
     {
