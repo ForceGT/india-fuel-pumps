@@ -1,4 +1,4 @@
-## Census update — 2026-12-16
+## Census update — 2026-12-17
 
 ### Summary
 
@@ -19,4 +19,4 @@
 | SHELL | 334 | 334 | 0 — |
 
 ---
-*Generated: 2026-12-16T13:27:23.783Z*
+*Generated: 2026-12-17T08:42:44.642Z*
