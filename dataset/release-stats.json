@@ -1,6 +1,6 @@
 {
   "previous": {
-    "generatedAt": "2026-12-16T13:27:23.783Z",
+    "generatedAt": "2026-12-17T08:42:44.642Z",
     "totalOutlets": 104907,
     "brands": {
       "hpcl": 25005,
@@ -14,12 +14,12 @@
     "missingBrands": []
   },
   "current": {
-    "generatedAt": "2026-12-17T08:42:44.642Z",
-    "totalOutlets": 104907,
+    "generatedAt": "2026-12-18T08:09:49.214Z",
+    "totalOutlets": 104931,
     "brands": {
       "hpcl": 25005,
-      "iocl": 40108,
-      "bpcl": 28337,
+      "iocl": 40134,
+      "bpcl": 28335,
       "jiobp": 2058,
       "nayara": 9065,
       "shell": 334
