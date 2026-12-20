@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T12:13:33.136Z",
-  "totalOutlets": 105062,
+  "generatedAt": "2026-12-20T07:59:22.593Z",
+  "totalOutlets": 105050,
   "brands": {
     "hpcl": 25118,
-    "iocl": 40147,
+    "iocl": 40135,
     "bpcl": 28340,
     "jiobp": 2058,
     "nayara": 9065,
@@ -28,12 +28,12 @@
     },
     {
       "prefix": "t9g",
-      "file": "shards/t9g.970d4d87cf0ffe64.json",
+      "file": "shards/t9g.1fad6628262b434d.json",
       "count": 2
     },
     {
       "prefix": "t9q",
-      "file": "shards/t9q.5f57987f4bd482c1.json",
+      "file": "shards/t9q.59daf9e2752f6f3d.json",
       "count": 148
     },
     {
@@ -43,7 +43,7 @@
     },
     {
       "prefix": "t9u",
-      "file": "shards/t9u.5033bb673cf91540.json",
+      "file": "shards/t9u.47741191371caef2.json",
       "count": 2
     },
     {
@@ -63,7 +63,7 @@
     },
     {
       "prefix": "t9y",
-      "file": "shards/t9y.6bbce4a84130d4b2.json",
+      "file": "shards/t9y.e70700d0af9a2100.json",
       "count": 1997
     },
     {
@@ -83,7 +83,7 @@
     },
     {
       "prefix": "tdj",
-      "file": "shards/tdj.db3bbfc26102a399.json",
+      "file": "shards/tdj.554dcc7d72ec370b.json",
       "count": 640
     },
     {
@@ -103,22 +103,22 @@
     },
     {
       "prefix": "tdp",
-      "file": "shards/tdp.6b4769d0cd79eb4f.json",
+      "file": "shards/tdp.5600729c17186692.json",
       "count": 1529
     },
     {
       "prefix": "tdq",
-      "file": "shards/tdq.b2ee26779db33aa4.json",
-      "count": 873
+      "file": "shards/tdq.5ca62b3eb37acc07.json",
+      "count": 871
     },
     {
       "prefix": "tdr",
-      "file": "shards/tdr.5f71dd41b47f333c.json",
-      "count": 1848
+      "file": "shards/tdr.56fcc15017244b8c.json",
+      "count": 1846
     },
     {
       "prefix": "tds",
-      "file": "shards/tds.ad753fe5150c8594.json",
+      "file": "shards/tds.efa0ba268a312e74.json",
       "count": 148
     },
     {
@@ -183,7 +183,7 @@
     },
     {
       "prefix": "tee",
-      "file": "shards/tee.ab1c46bcd207e0b4.json",
+      "file": "shards/tee.fc23236bed51e169.json",
       "count": 419
     },
     {
@@ -193,7 +193,7 @@
     },
     {
       "prefix": "teg",
-      "file": "shards/teg.b74b495e4925f694.json",
+      "file": "shards/teg.b1f28b43fdf5f84b.json",
       "count": 978
     },
     {
@@ -208,7 +208,7 @@
     },
     {
       "prefix": "tek",
-      "file": "shards/tek.4571bda7c374e7bb.json",
+      "file": "shards/tek.c87d2514f34f6016.json",
       "count": 1302
     },
     {
@@ -223,8 +223,8 @@
     },
     {
       "prefix": "tep",
-      "file": "shards/tep.6a6065dcc8601cf6.json",
-      "count": 1693
+      "file": "shards/tep.8a96aef8fb9c2fc5.json",
+      "count": 1688
     },
     {
       "prefix": "teq",
@@ -278,7 +278,7 @@
     },
     {
       "prefix": "tf0",
-      "file": "shards/tf0.2f3045597b031abb.json",
+      "file": "shards/tf0.f8fec1e358bb4fe7.json",
       "count": 1113
     },
     {
@@ -393,12 +393,12 @@
     },
     {
       "prefix": "tgf",
-      "file": "shards/tgf.ddc53a70a6c33336.json",
+      "file": "shards/tgf.13b55bc120bdd07c.json",
       "count": 957
     },
     {
       "prefix": "tgg",
-      "file": "shards/tgg.08aa1dd16c4e4189.json",
+      "file": "shards/tgg.33373339dbccb320.json",
       "count": 611
     },
     {
@@ -448,7 +448,7 @@
     },
     {
       "prefix": "ts4",
-      "file": "shards/ts4.9e580c463e4db931.json",
+      "file": "shards/ts4.a205ca25d1154973.json",
       "count": 552
     },
     {
@@ -463,7 +463,7 @@
     },
     {
       "prefix": "ts7",
-      "file": "shards/ts7.73f57a9dfc261f11.json",
+      "file": "shards/ts7.3b1e6eb3617f5670.json",
       "count": 786
     },
     {
@@ -508,7 +508,7 @@
     },
     {
       "prefix": "tsm",
-      "file": "shards/tsm.47e91949b624c958.json",
+      "file": "shards/tsm.07f7e1089954d731.json",
       "count": 651
     },
     {
@@ -598,7 +598,7 @@
     },
     {
       "prefix": "ttm",
-      "file": "shards/ttm.617f64e23d235bf0.json",
+      "file": "shards/ttm.1c6920f32d62916a.json",
       "count": 1741
     },
     {
@@ -613,7 +613,7 @@
     },
     {
       "prefix": "ttq",
-      "file": "shards/ttq.73b65167fb569eec.json",
+      "file": "shards/ttq.326e277516c47e9d.json",
       "count": 2047
     },
     {
@@ -628,17 +628,17 @@
     },
     {
       "prefix": "ttt",
-      "file": "shards/ttt.a7cc2448b4c6564c.json",
+      "file": "shards/ttt.ed2ce5557142b3f9.json",
       "count": 1605
     },
     {
       "prefix": "ttu",
-      "file": "shards/ttu.85372152264ad463.json",
+      "file": "shards/ttu.f02f1c35caa0ba36.json",
       "count": 63
     },
     {
       "prefix": "ttv",
-      "file": "shards/ttv.7ef31e9ceddb30a8.json",
+      "file": "shards/ttv.e4b7580ebe30133f.json",
       "count": 441
     },
     {
@@ -683,12 +683,12 @@
     },
     {
       "prefix": "tu4",
-      "file": "shards/tu4.05e7a52769005985.json",
+      "file": "shards/tu4.093514e00e7e331c.json",
       "count": 198
     },
     {
       "prefix": "tu5",
-      "file": "shards/tu5.e3d2db9f73becbd6.json",
+      "file": "shards/tu5.a3c3258e7cf5e207.json",
       "count": 251
     },
     {
@@ -698,22 +698,22 @@
     },
     {
       "prefix": "tu7",
-      "file": "shards/tu7.1c00e83325e81e5c.json",
+      "file": "shards/tu7.687b617b3a631527.json",
       "count": 754
     },
     {
       "prefix": "tu8",
-      "file": "shards/tu8.04c39a522e6a189f.json",
+      "file": "shards/tu8.3f68b9118ec7d214.json",
       "count": 814
     },
     {
       "prefix": "tu9",
-      "file": "shards/tu9.af1ae236e457d8bc.json",
-      "count": 1103
+      "file": "shards/tu9.9dcdfd5107990030.json",
+      "count": 1102
     },
     {
       "prefix": "tub",
-      "file": "shards/tub.f57b1c05c2627a1a.json",
+      "file": "shards/tub.f7a3f3488a7e8643.json",
       "count": 1058
     },
     {
@@ -723,18 +723,18 @@
     },
     {
       "prefix": "tud",
-      "file": "shards/tud.7befce99cf7680d9.json",
-      "count": 1467
+      "file": "shards/tud.5fe5e7300d70ce40.json",
+      "count": 1466
     },
     {
       "prefix": "tue",
-      "file": "shards/tue.8028b3c5b2b64a47.json",
+      "file": "shards/tue.f94029973302241a.json",
       "count": 1363
     },
     {
       "prefix": "tuf",
-      "file": "shards/tuf.2d6f92a52489c235.json",
-      "count": 784
+      "file": "shards/tuf.7d918c29c3f93f39.json",
+      "count": 783
     },
     {
       "prefix": "tug",
@@ -763,7 +763,7 @@
     },
     {
       "prefix": "tun",
-      "file": "shards/tun.c8e8d4cd5797dc82.json",
+      "file": "shards/tun.1aa0cc76ea87689b.json",
       "count": 1337
     },
     {
@@ -808,12 +808,12 @@
     },
     {
       "prefix": "tuy",
-      "file": "shards/tuy.20014f9b734034ac.json",
+      "file": "shards/tuy.c2bf9bd85d7bf60e.json",
       "count": 104
     },
     {
       "prefix": "tuz",
-      "file": "shards/tuz.d0a69f57bc604d2f.json",
+      "file": "shards/tuz.ad71fb6372156346.json",
       "count": 52
     },
     {
@@ -853,12 +853,12 @@
     },
     {
       "prefix": "twh",
-      "file": "shards/twh.7ddb83133fa32e20.json",
+      "file": "shards/twh.b3e5af73620a7d67.json",
       "count": 63
     },
     {
       "prefix": "twj",
-      "file": "shards/twj.3da3237b0628d6de.json",
+      "file": "shards/twj.63243b8716c1308d.json",
       "count": 223
     },
     {
@@ -883,7 +883,7 @@
     },
     {
       "prefix": "w41",
-      "file": "shards/w41.499cf3583f7d9743.json",
+      "file": "shards/w41.5b9e2f4b8a2f9e86.json",
       "count": 12
     },
     {
@@ -908,12 +908,12 @@
     },
     {
       "prefix": "wh0",
-      "file": "shards/wh0.364e57511c8d6530.json",
+      "file": "shards/wh0.9e17caea38185629.json",
       "count": 44
     },
     {
       "prefix": "wh1",
-      "file": "shards/wh1.fb949e42ad0c01b3.json",
+      "file": "shards/wh1.c02f7a0e837b132e.json",
       "count": 111
     },
     {
@@ -923,17 +923,17 @@
     },
     {
       "prefix": "wh3",
-      "file": "shards/wh3.a1dc63ff486ea2ba.json",
+      "file": "shards/wh3.0ea6895f3d061577.json",
       "count": 208
     },
     {
       "prefix": "wh4",
-      "file": "shards/wh4.629a6b8cadb716b4.json",
+      "file": "shards/wh4.144a52fb40085dc0.json",
       "count": 41
     },
     {
       "prefix": "wh6",
-      "file": "shards/wh6.ca9d7114cb21565a.json",
+      "file": "shards/wh6.2759127b0c49e45a.json",
       "count": 255
     },
     {
@@ -943,12 +943,12 @@
     },
     {
       "prefix": "wh8",
-      "file": "shards/wh8.9073b93540301b32.json",
+      "file": "shards/wh8.a82e55116d858edc.json",
       "count": 404
     },
     {
       "prefix": "wh9",
-      "file": "shards/wh9.b87c0d1f13331d22.json",
+      "file": "shards/wh9.c00e05c872b7bf9b.json",
       "count": 641
     },
     {
@@ -958,7 +958,7 @@
     },
     {
       "prefix": "whd",
-      "file": "shards/whd.1360a5abe141fe85.json",
+      "file": "shards/whd.cbff8c74f2b50cbd.json",
       "count": 368
     },
     {
@@ -973,12 +973,12 @@
     },
     {
       "prefix": "whg",
-      "file": "shards/whg.b93256d07099273a.json",
+      "file": "shards/whg.d48d241a503a499f.json",
       "count": 407
     },
     {
       "prefix": "whu",
-      "file": "shards/whu.69242650c109fe06.json",
+      "file": "shards/whu.d14844a353af833b.json",
       "count": 75
     },
     {
