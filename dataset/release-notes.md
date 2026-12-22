@@ -1,27 +1,27 @@
-## Census update — 2026-12-21
+## Census update — 2026-12-22
 
 ### Summary
 
 | Metric | Before | After | Δ |
 |--------|-------:|------:|--:|
-| **Total outlets** | 1,05,050 | 1,05,054 | **+4** |
+| **Total outlets** | 1,05,054 | 1,05,044 | **-10** |
 | **Shards** | 197 | 197 | 0 |
 
 ### Per brand
 
 | Brand | Before | After | Δ |
 |-------|-------:|------:|--:|
-| BPCL | 28,340 | 28,340 | 0 — |
+| BPCL | 28,340 | 28,336 | -4 📉 |
 | HPCL | 25,118 | 25,118 | 0 — |
-| IOCL | 40,135 | 40,136 | +1 📈 |
+| IOCL | 40,136 | 40,130 | -6 📉 |
 | JIOBP | 2,058 | 2,058 | 0 — |
 | NAYARA | 9,065 | 9,065 | 0 — |
-| SHELL | 334 | 337 | +3 📈 |
+| SHELL | 337 | 337 | 0 — |
 
 ### Changed brands
 
-- **IOCL**: +1 outlets (40,135 → 40,136)
-- **SHELL**: +3 outlets (334 → 337)
+- **BPCL**: -4 outlets (28,340 → 28,336)
+- **IOCL**: -6 outlets (40,136 → 40,130)
 
 ---
-*Generated: 2026-12-21T09:15:57.216Z*
+*Generated: 2026-12-22T09:40:35.775Z*
