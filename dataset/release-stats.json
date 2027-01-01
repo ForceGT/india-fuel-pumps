@@ -1,19 +1,5 @@
 {
   "previous": {
-    "generatedAt": "2026-12-30T10:02:13.747Z",
-    "totalOutlets": 105092,
-    "brands": {
-      "hpcl": 25008,
-      "iocl": 40253,
-      "bpcl": 28371,
-      "jiobp": 2058,
-      "nayara": 9065,
-      "shell": 337
-    },
-    "shardCount": 197,
-    "missingBrands": []
-  },
-  "current": {
     "generatedAt": "2026-12-31T12:16:30.509Z",
     "totalOutlets": 105141,
     "brands": {
@@ -23,6 +9,20 @@
       "jiobp": 2058,
       "nayara": 9065,
       "shell": 337
+    },
+    "shardCount": 197,
+    "missingBrands": []
+  },
+  "current": {
+    "generatedAt": "2027-01-01T10:25:38.227Z",
+    "totalOutlets": 105232,
+    "brands": {
+      "hpcl": 25007,
+      "iocl": 40309,
+      "bpcl": 28466,
+      "jiobp": 2058,
+      "nayara": 9065,
+      "shell": 327
     },
     "shardCount": 197,
     "missingBrands": []
